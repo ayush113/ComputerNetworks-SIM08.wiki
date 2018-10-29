@@ -17,6 +17,7 @@ The sender is intially unaware of the congestion in the network and sends ECE an
 After receiving the TCP segment with the ECE bit set, the sender must acknowledge the congestion indication. Until the acknowledgement is sent, the receiver  continues to send packets with the ECE bit set. For acknowledgement, the sender sets the CWR bit in the TCP header. If the buffer is greater than the threshold in the bottleneck then ECN is set to 11 (CE) in the IP datagram by the router. The receiver sees the ECN bits of the IP datagram and sends back a packet to the sender with the ECN as 10 in the IP datagram and ECE = 1 and CWR = 0 in the TCP header.
 
 ![No img](https://github.com/ayush113/ComputerNetworks-SIM08/blob/master/StateDiagrams/ECN%20End%20of%20Congestion.png)<br/>
+If there is no congestion present, the router does not change the ECN bits of the IP datagram and the receiver receives the acknowledgement of the congestion indication. It then sends a TCP packet with the ECE and CWR bit set to 0 as there is no congestion present as indicated by the ECN bits of the IP datagram. Upon receiving this packet, the sender goes back to the state with no congestion.
 
 ### State Diagram of ABE<br/>
 
