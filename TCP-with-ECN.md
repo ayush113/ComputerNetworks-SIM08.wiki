@@ -1,10 +1,5 @@
 # TCP with explicit congestion notification
 
-
-Adding alternative backoff feature in ECN Algorithm
-
-ECN
-
 Conventionally, TCP/IP networks signal congestion by dropping packets.  What is the effect of the loss of packets?
 
 The protocol must realise there was a packet loss and it must wait for a timeout or a duplicate acknowledgment for this to occur. It copes with the loss of a packet through retransmission. In the TCP protocol, when there is a retransmission, the transmission rate is halved and is increased later in small steps (slow start) during the transmission. So a packet loss can lead to deadlocks also for a few seconds in the transmission.
