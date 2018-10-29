@@ -11,6 +11,7 @@
 ![No Image](https://github.com/ayush113/ComputerNetworks-SIM08/blob/master/StateDiagrams/ECN%20incipient%201.png)<br/>
 
 ![No Img](https://github.com/ayush113/ComputerNetworks-SIM08/blob/master/StateDiagrams/ECN%20inception%202.png)<br/>
+After receiving the TCP segment with the ECE bit set, the sender must acknowledge the congestion indication. Until the acknowledgement is sent, the receiver  continues to send packets with the ECE bit set. For acknowledgement, the sender sets the CWR bit in the TCP header. If the buffer is greater than the threshold in the bottleneck then ECN is set to 11 (CE) in the IP datagram by the router. The receiver sees the ECN bits of the IP datagram and sends back a packet to the sender with the ECN as 10 in the IP datagram and ECE = 1 and CWR = 0 in the TCP header.
 
 ![No img](https://github.com/ayush113/ComputerNetworks-SIM08/blob/master/StateDiagrams/ECN%20End%20of%20Congestion.png)<br/>
 
