@@ -8,7 +8,7 @@ Explicit Congestion Notification is a mechanism for managing congestion without 
 
 ECN requires support from both the internet and transport layer as routers operate in the internet layer and transmission rate is handled by the endpoints at the transport layer. With ECN, the congestion is indicated by setting the ECN field within an IP packet to CE and is echoed back by the receiver to the transmitter by setting proper bits in the header of the transport protocol.
 
-Working of ECN :<br>
+<b>Working of ECN :<b><br>
 1. With IP :<br>
    Uses the two LSB of DiffServ field in the IPv4 or IPv6 header. The 4 code points for this field are<br>
    00 -  Non ECN-Capable Transport, Non-ECT<br>
