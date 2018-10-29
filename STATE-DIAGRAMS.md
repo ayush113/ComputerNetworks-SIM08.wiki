@@ -1,5 +1,7 @@
 ### State Diagram for congestion control in TCP<br/>
 
+![No Image](https://github.com/ayush113/ComputerNetworks-SIM08/blob/master/StateDiagrams/TCP%20Congestion.png)<br/>
+
 
 ### State Diagram for ECN in TCP<br/>
 
