@@ -1,15 +1,15 @@
-Welcome to the our wiki for our project : <b>Adding the feature of Alternative Backoff with ECN to ns3</b>
+# Welcome to the our wiki for our project : <b>Adding the feature of Alternative Backoff with ECN to ns3</b>
 
 This project was taken up as part of the Computer Networks course in the 5th semester of Computer Science and Engineering at National Institute of Technology, Karnataka.
 
-<b>Project Contributors</b>
+### <b>Project Contributors</b>
 
 Ayush Kumar<br>
 Gauri Baraskar<br>
 Sanjana Krishnam<br><br>
 Please use the sidebar to navigate through our wiki.
 
-<b>Timeline</b><br>
+### <b>Timeline</b><br>
 
 Week 1 (September 21st - September 28th)
 
