@@ -7,9 +7,19 @@ Case 1: if m_abeMode is true and ECE bit is set, sender reduces cwnd by beta (0.
 Case 2: if m_abeMode is false and ECE bit is set, sender reduced cwnd by beta (0.5) <br/><br/>
 
 2. Testing of ABE feature:<br/>
+
 <b>Topology and attribute values:</b><br/>
 The test our implementation of ABE we decided to build a dumbbell topology with a sender on the left side and rone receiver on the right and two routers in the middle. To create a congestion we kept the bandwidth between the hosts and routers comparatively larger than the bottleneck bandwidth (link between the routers). The installed AQM mechanism we use is RED. To enable ECN we set the default values of UseEcn and UseHardDrop to true and false respectively.
 
 <b>Analysis:</b>
 For analysis we enabled pcap on all the links. We analysed the pcap files using wireshark which gives all details on IP and TCP header. The sender sends the receiver ECE = 1 and CWR = 1 to tell that it is ECN enabled and the receiver sends ECE = 1 and CWR = 0 for acknowledgement.
 
+![Pcap file 1](https://github.com/ayush113/ComputerNetworks-SIM08/blob/master/StateDiagrams/cn1.png)<br/>
+The above image shows the marking of ECE and CWR during TCP handshake.
+<br/><br/><br/><br/>
+![Pcap file 2 flags](https://github.com/ayush113/ComputerNetworks-SIM08/blob/master/StateDiagrams/cn2.png)<br/>
+The above is a detailed picture of flags field in TCP header as sent by the sender.
+<br/><br/><br/><br/>
+![Pcap file 3 flags](https://github.com/ayush113/ComputerNetworks-SIM08/blob/master/StateDiagrams/cn3.png)<br/>
+The above is a detailed picture of flags field in TCP header as acknowledged by the receiver.
+<br/><br/><br/><br/>
