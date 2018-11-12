@@ -23,3 +23,8 @@ The above is a detailed picture of flags field in TCP header as sent by the send
 ![Pcap file 3 flags](https://github.com/ayush113/ComputerNetworks-SIM08/blob/master/StateDiagrams/cn3.png)<br/>
 The above is a detailed picture of flags field in TCP header as acknowledged by the receiver.
 <br/><br/><br/><br/>
+
+3. Testing ABE feature with Adaptive Red Tests:<br/>
+
+<b>Topology and Attribute Values</b><br/>
+The adaptive red tests file in traffic-control tests of ns-3 gives us a basic topology to test ABE. This topology has 2 senders and 2 receivers 
