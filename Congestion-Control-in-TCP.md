@@ -7,7 +7,9 @@ Tcp congestion control uses various techinques like slow start , congestion avoi
 All TCP connections start with Slow Start where the cwnd is initially set to a small value. As the sender starts receiving acknowledgements the sender increases its cwnd by 1 MSS for each acknowledged packet.The outflow of packets starts with a slow rate but grows exponentially eventually.
 Way to exit Slow Start:
 1. The Slow Start phase ends when either there is a packet loss. In case of a packet loss which is inferred by receiving three duplicate acks, the system enters fast recovery.<br>
-2. In case of the reaching ssthresh the system enters congestion avoidance mode.<br>
+2. In case of the reaching ssthresh the system enters congestion avoidance mode.
+
+fas
 
 ### B. CA mode
 In CA mode the sender increases cwnd by 1 MSS. The system remians in this state as long as it receives acknowledgements according to sequence numbers.
