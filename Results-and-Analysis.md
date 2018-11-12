@@ -1,4 +1,4 @@
-# Results and Analysis
+
 
 ### Attempt 1: Using our own topology
 A simple dumbbell topology with one node on each side acting as a sender and<br/>
