@@ -1,6 +1,6 @@
-<b>Testing of ABE implementation in ns3<br/><br/></b>
+## Testing of ABE implementation in ns3<br/><br/>
 <b>Attempt 1 :</b>
-To test our implementation of ABE we decided to build a dumbbell topology with a sender on the left side and and receiver on the right and two routers in the middle. To create a congestion we kept the bandwidth between the hosts and routers comparatively larger than the bottleneck bandwidth (link between the routers). The installed AQM mechanism we use is RED. To enable ECN we set the values of UseEcn and UseHardDrop to true and false respectively in our test file.<br>
+To test our implementation of ABE we decided to build a dumbbell topology with a sender on the left side and and receiver on the right and two routers in the middle. To create congestion we kept the bandwidth between the hosts and routers comparatively larger than the bottleneck bandwidth (link between the routers). The installed AQM mechanism we use is RED. To enable ECN we set the values of UseEcn and UseHardDrop to true and false respectively in our test file.<br>
 
 <b>Analysis :</b>
 For analysis we enabled pcap on all the links. We analysed the pcap files using wireshark which gives all details on IP and TCP header. The sender sends the receiver ECE = 1 and CWR = 1 to tell that it is ECN enabled and the receiver sends ECE = 1 and CWR = 0 for acknowledgement.
@@ -18,7 +18,12 @@ The above is a detailed picture of flags field in TCP header as acknowledged by 
 <b>Error : 
 The ECN capable connection was being established but the following packets were non-ECT and the pcap files were empty.</b>
 
-<b>Attempt 2 :</b>
+<b>Attempt 2 :</b> Realising the error might be in our topology, we ran RED test in the examples folder with UseEcn and UseHardDrop to true and false respectively. To create congestion we kept the bandwidth between the hosts and routers comparatively larger than the bottleneck bandwidth (link between the routers).
+
+<b>Analysis :</b>
+For analysis we enabled pcap on all the links. We analysed the pcap files using wireshark which gives all details on IP and TCP header. The sender sends the receiver ECE = 1 and CWR = 1 to tell that it is ECN enabled and the receiver sends ECE = 1 and CWR = 0 for acknowledgement. 
+
+<b>Error : Some data packets were enabled with ECN but some were not despite setting the UseEcn and UseHardDrop accordingly. The second time the test was run, pcap files were empty.<b>
 
 
 Attempt 3. Testing ABE feature with Adaptive Red Tests:<br/>
