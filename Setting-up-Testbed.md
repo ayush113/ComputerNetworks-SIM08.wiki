@@ -26,7 +26,28 @@ For analysis we enabled pcap on all the links. We analysed the pcap files using 
 <b>Error : Some data packets were enabled with ECN but some were not despite setting the UseEcn and UseHardDrop accordingly. The second time the test was run, pcap files were empty.<b>
 
 
-Attempt 3. Testing ABE feature with Adaptive Red Tests:<br/>
+<b>Attempt 3 :</b>We tried to analyse whether there was an error in our code change to the socket base. We ran adaptive RED test in the examples folder with UseEcn and UseHardDrop to true and false respectively. To create congestion we kept the bandwidth between the hosts and routers comparatively larger than the bottleneck bandwidth (link between the routers).
+
+<b>Analysis :</b>
+For analysis we enabled pcap on all the links. We analysed the pcap files using wireshark which gives all details on IP and TCP header. The sender sends the receiver ECE = 1 and CWR = 1 to tell that it is ECN enabled and the receiver sends ECE = 1 and CWR = 0 for acknowledgement. The Receiver sends ECN echo packets to the sender and it goes to fast transmission after a while.
+
+<b>Error : The receiver continued to send ECN-echo packets back to the sender but the sender didn't set the CWR packets in response to this and it eventually went to fast recovery.<b>
+
+<b>Final Attempt:</b> We implemented changes suggested by the mentor to the topology. It was a dumbell topology consisting of 5 senders, 5 receivers and 2 routers. The bandwidth between each sender to router was set to 150mbps and the bandwidth between router to router was set to 150ms. 
+
+<b>Analysis :</b>
+For analysis we enabled pcap on all the links. We analysed the pcap files using wireshark which gives all details on IP and TCP header. The sender sends the receiver ECE = 1 and CWR = 1 to tell that it is ECN enabled and the receiver sends ECE = 1 and CWR = 0 for acknowledgement. The Receiver sends ECN echo packets to the sender and the sender responds with CWR bit set in its packets to the receiver.
+
+<b>Code snippet :</b>
+
+
+
+
+
+
+
+
+
 
 <b>Topology and Attribute Values</b><br/>
 The adaptive red tests file in traffic-control tests of ns-3 gives us a basic topology to test ABE. This topology has 2 senders and 2 receivers 
