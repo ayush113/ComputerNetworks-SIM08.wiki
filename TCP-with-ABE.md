@@ -1,6 +1,6 @@
 # Alternative Backoff With ECN
 
-Alternative Backoff with ECN (ABE)  is a proposed solution for handling queue delays.
+Alternative Backoff with ECN (ABE)  is a proposed solution for handling throughput and latency.
 
 ### Characteristics :<br/>
 Adding a difference in the way TCP handles packet loss and a ECN marked packet,which is a notification for congestion in the network.
