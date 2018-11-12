@@ -18,7 +18,7 @@ Ways to exit CA mode:
 ### C. Fast Recovery
 In fast recovery the network is trying to recover from the packet loss that forced the network to enter this state.
 Ways to exit Fast Recovery:
-1. As soon as the sender receives a proper acknowledgement number the system goes to CA mode.
+1. As soon as the sender receives a proper acknowledgement number the system goes to CA mode.<br>
 2.Or in case of a timeout the network goes back to SS by resetting cwnd.
 
 
