@@ -1,4 +1,4 @@
-## Traditional Congestion Control in TCP with state Diagram
+## Traditional Congestion Control in TCP
 
 
 Tcp congestion control uses various techniques like slow start, congestion avoidance and AIMD to avoid congestion in network. The techniques are interleaved in the form of a FSM and the network changes state based on the occurrence of an event.The very earlier implementation of TCP did not include fast recovery but since the implementation of TCP Reno fast recovery has been included.
