@@ -6,3 +6,13 @@ The ABE attribute was added to the class from the header file so that can be use
 Case 1: if m_abeMode is true and ECE bit is set, sender reduces cwnd by beta (0.8)<br>
 Case 2: if m_abeMode is false and ECE bit is set, sender reduced cwnd by beta (0.5) <br/>
 ### Code Snippet<br/>
+<br/>
+1. tcp-socket-base.h
+<br/><br/>
+
+2. tcp-socket-base.cc
+<br/><br/>
+
+3. tcp-socket-base.cc in SendDataPacket() 
+<br/><br/>
+![](https://github.com/ayush113/ComputerNetworks-SIM08/blob/master/results/packet_handling.png)
