@@ -6,7 +6,7 @@
 "5. State diagrams":https://github.com/ayush113/ComputerNetworks-SIM08/wiki/State-Diagrams
 "6. Implementation of ABE in ns3":https://github.com/ayush113/ComputerNetworks-SIM08/wiki/Implementation-of-ABE-in-ns3
 "7. Setting up Testbed":https://github.com/ayush113/ComputerNetworks-SIM08/wiki/Setting-up-Testbed
-"8. Results and Analysis":https://github.com/ayush113/ComputerNetworks-SIM08/wiki/Results-&-Analysis
+"8. Results and Analysis":https://github.com/ayush113/ComputerNetworks-SIM08/wiki/Results-and-Analysis
     "TCP header observations":https://github.com/ayush113/ComputerNetworks-SIM08/wiki/TCP-header-observations
     "CWND observations":https://github.com/ayush113/ComputerNetworks-SIM08/wiki/CWND-observations
 
