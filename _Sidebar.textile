@@ -17,7 +17,7 @@
     * "TCP header observations":https://github.com/ayush113/ComputerNetworks-SIM08/wiki/TCP-header-observations
     * "CWND observations":https://github.com/ayush113/ComputerNetworks-SIM08/wiki/CWND-observations
     * "Throughput observations":https://github.com/ayush113/ComputerNetworks-SIM08/wiki/Throughput-observations
-
+    * "RTT observations":https://github.com/ayush113/ComputerNetworks-SIM08/wiki/RTT-Observations
 
 
 
