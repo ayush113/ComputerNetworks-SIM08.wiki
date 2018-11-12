@@ -1,6 +1,6 @@
 
-"1. Home":https://github.com/ayush113/ComputerNetworks-SIM08/wiki
-"2. Congestion Control in TCP":https://github.com/ayush113/ComputerNetworks-SIM08/wiki/Congestion-Control-in-TCP
+1. "Home":https://github.com/ayush113/ComputerNetworks-SIM08/wiki
+2. "Congestion Control in TCP":https://github.com/ayush113/ComputerNetworks-SIM08/wiki/Congestion-Control-in-TCP
 "3. TCP with ECN":https://github.com/ayush113/ComputerNetworks-SIM08/wiki/TCP-with-ECN
 "4. TCP with ABE":https://github.com/ayush113/ComputerNetworks-SIM08/wiki/TCP-with-ABE
 "5. State diagrams":https://github.com/ayush113/ComputerNetworks-SIM08/wiki/State-Diagrams
