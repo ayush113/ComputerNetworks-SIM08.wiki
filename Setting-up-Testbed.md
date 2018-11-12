@@ -43,7 +43,7 @@ For analysis we enabled pcap on all the links. We analysed the pcap files using 
 <b>Analysis :</b>
 For analysis we enabled pcap on all the links. We analysed the pcap files using wireshark which gives all details on IP and TCP header. The sender sends the receiver ECE = 1 and CWR = 1 to tell that it is ECN enabled and the receiver sends ECE = 1 and CWR = 0 for acknowledgement. The Receiver sends ECN echo packets to the sender and the sender responds with CWR bit set in its packets to the receiver.
 
-<b>Code snippet :</b>
+
 
 
 
