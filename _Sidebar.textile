@@ -11,7 +11,7 @@
 
 6. "Implementation of ABE in ns3":https://github.com/ayush113/ComputerNetworks-SIM08/wiki/Implementation-of-ABE-in-ns3
 
-7. "Setting up Testbed":https://github.com/ayush113/ComputerNetworks-SIM08/wiki/Setting-up-Testbed
+7. "Setting up Testing":https://github.com/ayush113/ComputerNetworks-SIM08/wiki/Setting-up-Testbed
 
 8. "Results and Analysis":https://github.com/ayush113/ComputerNetworks-SIM08/wiki/Results-and-Analysis
     * "TCP header observations":https://github.com/ayush113/ComputerNetworks-SIM08/wiki/TCP-header-observations
